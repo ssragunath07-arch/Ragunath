@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Theme</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  height:100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+.container{
+  text-align:center;
+  color:white;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+  animation: fadeIn 1.5s ease;
+}
+
+h1{
+  font-size:30px;
+  margin-bottom:15px;
+  text-shadow:0 0 10px white;
+}
+
+p{
+  margin-bottom:25px;
+  font-size:16px;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background:white;
+  color:#ff4e78;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#ff4e78;
+  color:white;
+  transform:scale(1.1);
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* Floating Hearts */
+.heart{
+  position:absolute;
+  bottom:-10px;
+  color:white;
+  font-size:20px;
+  animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp{
+  0%{ transform:translateY(0); opacity:1;}
+  100%{ transform:translateY(-100vh); opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1 id="loveText">You Are Special 💕</h1>
+  <p>Every moment with you feels magical ✨</p>
+  <button onclick="showLove()">Click for Surprise 💌</button>
+</div>
+
+<script>
+function showLove(){
+  document.getElementById("loveText").innerHTML = "I Like You So Much ❤️";
+  alert("You make my world brighter 💖✨");
+}
+
+/* Generate floating hearts */
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "💖";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = Math.random() * 20 + 15 + "px";
+  heart.style.animationDuration = Math.random() * 3 + 3 + "s";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}, 300);
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Theme</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  height:100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+.container{
+  text-align:center;
+  color:white;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+  animation: fadeIn 1.5s ease;
+}
+
+h1{
+  font-size:30px;
+  margin-bottom:15px;
+  text-shadow:0 0 10px white;
+}
+
+p{
+  margin-bottom:25px;
+  font-size:16px;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background:white;
+  color:#ff4e78;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#ff4e78;
+  color:white;
+  transform:scale(1.1);
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* Floating Hearts */
+.heart{
+  position:absolute;
+  bottom:-10px;
+  color:white;
+  font-size:20px;
+  animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp{
+  0%{ transform:translateY(0); opacity:1;}
+  100%{ transform:translateY(-100vh); opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1 id="loveText">You Are Special 💕</h1>
+  <p>Every moment with you feels magical ✨</p>
+  <button onclick="showLove()">Click for Surprise 💌</button>
+</div>
+
+<script>
+function showLove(){
+  document.getElementById("loveText").innerHTML = "I Like You So Much ❤️";
+  alert("You make my world brighter 💖✨");
+}
+
+/* Generate floating hearts */
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "💖";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = Math.random() * 20 + 15 + "px";
+  heart.style.animationDuration = Math.random() * 3 + 3 + "s";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}, 300);
+</script>
+
+</body>
+</html>
